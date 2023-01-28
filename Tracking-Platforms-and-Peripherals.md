@@ -6,7 +6,7 @@ Compatibility Legend
 - :white_large_square: Platform-agnostic/Multiplatform
 
 # Positional Tracking
-## :white_large_square: [SteamVR/OpenVR](https://www.steamvr.com/en/)
+## ⬜ [SteamVR/OpenVR](https://www.steamvr.com/en/)
 SteamVR is a virtual reality platform developed by Valve. It uses the OpenVR API to support a wide range of VR devices, including the HTC Vive, Oculus Rift, and Windows Mixed Reality headsets. SteamVR also includes a set of tools for developers, such as the SteamVR SDK and the SteamVR Input System. Some recent experimental work has shown SteamVR trackers as capable of measuring high quality positional data for research in certain contexts, making it a relatively affordable way to record this data.
 
 ### Useful Links & Software
