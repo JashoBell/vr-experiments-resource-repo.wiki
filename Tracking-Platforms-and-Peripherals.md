@@ -19,7 +19,8 @@ OptiTrack is a motion capture system that provides high-precision, real-time tra
 ## :white_large_square: [Worldviz-PPT](https://www.worldviz.com/virtual-reality-motion-tracking)
 Worldviz-PPT is a VR motion tracking system developed by WorldViz, a company that specializes in VR technology for enterprise and research applications. "Precision Position Tracking" uses active infrared markers and cameras to provide accurate, low-latency tracking of objects and people in 3D space. Worldviz-PPT is often used in research settings, such as cognitive psychology and spatial cognition studies, as it allows for precise measurements and data collection.
 
-## :white_large_square: [VRPN](https://github.com/vrpn/vrpn/wiki) - VRPN is a middleware library that allows for the tracking of VR devices and other peripheral devices over a network. It was designed to allow for the use of multiple different tracking systems and devices in a single VR application, and to allow for the tracking data to be shared between multiple applications and computers. It supports a wide range of tracking devices and protocols, including OptiTrack, Worldviz-PPT, and many other motion capture systems.
+## :white_large_square: [VRPN](https://github.com/vrpn/vrpn/wiki)
+VRPN is a middleware library that allows for the tracking of VR devices and other peripheral devices over a network. It was designed to allow for the use of multiple different tracking systems and devices in a single VR application, and to allow for the tracking data to be shared between multiple applications and computers. It supports a wide range of tracking devices and protocols, including OptiTrack, Worldviz-PPT, and many other motion capture systems.
 
 ### Useful Links
 - 🟢 [UVRPN](https://github.com/hendrik-schulte/UVRPN) - A plugin that implements VRPN-based trackers and controllers in Unity.
