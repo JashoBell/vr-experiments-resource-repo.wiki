@@ -3,7 +3,7 @@
 - :white_large_square: Platform-agnostic/Multiplatform
 
 ## Experimental Considerations
-[Guidelines for immersive virtual reality in psychological research (Vasser & Aru, 2020)](https://doi.org/10.1016/j.copsyc.2020.04.010)
+- :white_large_square: [Guidelines for immersive virtual reality in psychological research (Vasser & Aru, 2020)](https://doi.org/10.1016/j.copsyc.2020.04.010)
 
 
 ## Optimization
