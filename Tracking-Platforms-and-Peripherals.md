@@ -12,6 +12,7 @@ SteamVR is a virtual reality platform developed by Valve. It uses the OpenVR API
 ### Useful Links & Software
 - [SDK Repository](https://github.com/ValveSoftware/openvr) - contains the OpenVR SDK, which is the software development kit for SteamVR. It includes documentation, samples, and other resources to aid SteamVR development.
 - [OpenVR Advanced Settings](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings) - a third-party tool that allows users to customize various settings and options in SteamVR, such as manipulating the chaperone bounds and tracking universe, or creating settings profiles.
+- [Base Station FOV Viewer](https://nono-00.itch.io/base-station-fov-viewer) A Unity app that displays the field of view, direction and range of your SteamVR lighthouses in a 3D environment.
 
 ## 🟢🟧  [Optitrack](https://optitrack.com/)
 OptiTrack is a motion capture system that provides high-precision, real-time tracking of objects and people. It uses cameras and infrared markers (passive or active) to track the position and orientation of objects in 3D space. OptiTrack is used in a wide range of applications, including animation, film production, sports training, and research. It is a popular choice for VR research due to its high precision and wide range of tracking options.
