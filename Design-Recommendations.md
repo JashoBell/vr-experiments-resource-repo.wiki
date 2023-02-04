@@ -7,7 +7,7 @@
 - ⬜ [Accuracy and precision of stimulus timing and reaction times with Unreal Engine and SteamVR](https://doi.org/10.1371/journal.pone.0231152) (Wiesing et al., 2020) - An assessment of stimulus presentation and response time accuracy for UE4- indicates that use of built-in timing mechanisms for recording RT is insufficient, and outlines the use of a background application to achieve framerate-independent recordings. The same considerations should likely be made of Unity, as its API is largely framerate-dependent.
 
 ## Ergonomic Considerations
-- ⬜ [Factors associated with virtual reality sickness in head-mounted displays: A systematic review and meta-analysis](https://www.frontiersin.org/articles/10.3389/fnhum.2020.00096/full) (Saredakis et al., 2020) - A review of technological and design factors which contribute to the development of simulator sickness.
+- ⬜ [Factors associated with virtual reality sickness in head-mounted displays: A systematic review and meta-analysis](https://www.frontiersin.org/articles/10.3389/fnhum.2020.00096/full) (Saredakis et al., 2020) - A review of technological and design factors which contribute to the development of simulator sickness in VR.
 
 ## Optimization
 - :green_circle: [Mixed Reality Optimization - Microsoft Learn](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/performance-recommendations-for-unity?tabs=openxr)
