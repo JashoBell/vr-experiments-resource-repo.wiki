@@ -14,7 +14,7 @@ This section of the wiki contains studies which have been open-sourced or have p
 - Hardware Platform(s): OpenVR, NataTech
     - HMD: HTC Vive
     - Tracking/Response hardware: 2x Vive controllers, 2x  Natatech button pads
-- Assets Available: A fully textured 3D lab scene with baked lighting [video](https://osf.io/fnezh). A set of scripts that handle the controlled presentation of visual stimuli and data collection. Collected data and analysis scripts.
+- Assets Available: A fully textured 3D lab scene with baked lighting ([video](https://osf.io/fnezh)). A set of scripts that handle the controlled presentation of visual stimuli and data collection. Collected data and analysis scripts.
 - Relevant Links:
     - [Github (Experiment)](https://github.com/MiWiesing/UnrealEngine/tree/KogNeuroVR) (Note: Requires Epic Games account with UE access)
     - [OSF (Analysis & Data)](https://osf.io/8bm9r/)
